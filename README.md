@@ -21,7 +21,7 @@ Um downloader de vídeos do YouTube que combina um userscript do Tampermonkey co
 
 ### 1. Clone o repositório
 ```bash
-git clone https://github.com/seu-usuario/Youtube-Downloader-Tampermonkey.git
+git clone https://github.com/Felipe-Alcantara/Youtube-Downloader-Tampermonkey.git
 cd Youtube-Downloader-Tampermonkey
 ```
 
